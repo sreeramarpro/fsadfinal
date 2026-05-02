@@ -1,0 +1,15 @@
+# Compiled class file
+*.class
+
+# Maven
+target/
+
+# IDE directories
+.idea/
+*.iml
+.vscode/
+
+# Ignore the hibernate config IF it contains real, sensitive passwords
+# (If it's just a local root/root dev database, it's okay to commit, 
+# but generally best practice is to use environment variables later).
+# hibernate.cfg.xml
